@@ -2,6 +2,11 @@ package main
 
 import "fmt"
 
+type Person struct {
+	Name string
+	Age  int
+}
+
 func main() {
 	var arr [5]int
 
@@ -15,4 +20,12 @@ func main() {
 	for i := 0; i < len(arr); i++ {
 		fmt.Println((arr[i]))
 	}
+
+	p1 := Person{}
+	p1.Name = "John"
+	p1.Age = 25
+
+	p2 := Person{Name: "Alice", Age: 30}
+
+	fmt.Println(p1, p2)
 }
